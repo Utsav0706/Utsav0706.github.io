@@ -247,10 +247,16 @@ table.res tr.pick td{background:var(--chip);font-weight:600}
 /* ---------- profile header ---------- */
 header{padding:26px 0 12px}
 .profile{margin-bottom:46px}
-.cover{height:230px;border:1px solid var(--line);border-top:2px solid var(--ink);
-  background:linear-gradient(180deg,rgba(14,19,26,0) 40%,rgba(14,19,26,.28)),url("assets/me/cover.webp") center 100%/cover no-repeat}
+.cover{position:relative;height:230px;overflow:hidden;border-top:2px solid var(--ink);
+  background:
+    radial-gradient(ellipse 38% 70% at 62% 8%,rgba(173,216,255,.85),rgba(173,216,255,0) 70%),
+    radial-gradient(ellipse 50% 90% at 18% 100%,rgba(70,96,190,.75),rgba(70,96,190,0) 70%),
+    linear-gradient(100deg,#4d5aa8 0%,#7f8fd0 34%,#a9b9ea 52%,#6f86cf 74%,#2f56b8 100%)}
+.cover-text{position:absolute;right:6%;top:50%;transform:translateY(-50%);margin:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px;
+  color:#fff;font-family:var(--display);font-weight:400;font-size:clamp(1.15rem,3.2vw,2.35rem);line-height:1.22;letter-spacing:-.01em;text-shadow:0 1px 12px rgba(20,30,80,.25)}
+.cover-text b{font-weight:800}
 .profile-row{display:flex;align-items:flex-start;gap:24px;padding:0 24px;margin-top:-64px}
-.avatar{width:148px;height:148px;border-radius:50%;object-fit:cover;border:5px solid var(--surface);background:var(--panel);flex:none;box-shadow:0 1px 0 var(--line)}
+.avatar{position:relative;z-index:2;width:148px;height:148px;border-radius:50%;object-fit:cover;border:5px solid var(--surface);background:var(--panel);flex:none;box-shadow:0 1px 0 var(--line)}
 .profile-id{padding-top:80px;min-width:0}
 .profile-id h1{font-size:clamp(2.2rem,5.4vw,3.6rem);margin:0 0 6px;line-height:1}
 .profile-id .title{margin:0 0 6px;font-family:var(--display);font-weight:600;font-size:1.12rem}
@@ -261,6 +267,7 @@ header{padding:26px 0 12px}
 .meta a.primary:hover,.meta a.primary:focus-visible{background:var(--signal);border-color:var(--signal);color:#fff}
 @media(max-width:640px){
   .cover{height:150px}
+  .cover-text{right:5%;font-size:1.02rem}
   .profile-row{flex-direction:column;align-items:flex-start;gap:12px;padding:0 4px;margin-top:-56px}
   .profile-id{padding-top:0}
   .avatar{width:112px;height:112px;border-width:4px}
