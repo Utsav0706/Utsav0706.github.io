@@ -17,10 +17,10 @@
   <div class="wrap">
     <a class="mark" href="#top">UTSAV JIVANI<span>.</span></a>
     <div class="navlinks">
+      <a href="#about">About</a>
       <a href="#projects">Projects</a>
-      <a href="#work">Work</a>
+      <a href="#work">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </div>
     <button class="theme-btn" id="theme-btn" type="button">Dark</button>
@@ -29,10 +29,26 @@
 
 <header id="top">
   <div class="wrap">
-    <div class="eyebrow"><span class="dot"></span><span class="label">London, UK &nbsp;·&nbsp; Open to software &amp; AI engineer roles</span></div>
+    <div class="profile">
+      <div class="cover" role="img" aria-label="Tower Bridge, London"></div>
+      <div class="profile-row">
+        <img class="avatar" src="assets/me/avatar.webp" width="400" height="400" alt="Utsav Jivani in front of Tower Bridge, London">
+        <div class="profile-id">
+          <h1>Utsav Jivani</h1>
+          <p class="title">Software Engineer · AI systems &amp; game AI</p>
+          <p class="where"><span class="dot"></span>London, UK &nbsp;·&nbsp; Open to software &amp; AI engineer roles</p>
+        </div>
+      </div>
+      <div class="meta contact-chips">
+        <a href="mailto:utsavjivani.07@gmail.com">Email</a>
+        <a href="tel:+447876882728">+44 7876 882728</a>
+        <a href="https://www.linkedin.com/in/utsavjivani07" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Utsav0706" target="_blank" rel="noopener">GitHub</a>
+        <a class="primary" href="Utsav_Jivani_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </div>
     <div class="hero-grid">
     <div>
-    <h1>Utsav<br>Jivani</h1>
     <p class="lede">Software engineer building <b>AI systems in Python</b> that are tested, measured and honest about their results, with a background in <b>Unity&nbsp;6</b> and <b>C#</b>.</p>
     <p class="summary">I built AI Engine, four connected systems covering a fact-checked research agent, an LLM router that cuts model costs by 93%, an agent evaluation harness and an LLMOps platform, with over 800 automated tests between them and one command that runs all four as a single system. Before that I spent six months as a Unity / C# game development intern, and my MSc dissertation benchmarked Utility AI against a finite state machine across 390 agent-runs.</p>
     </div>
@@ -82,14 +98,58 @@
       <div><span class="label">Experience</span><p>6-month Unity / C# internship at Sky Infoway</p></div>
       <div><span class="label">Available</span><p>Now, London (hybrid or on-site) or remote</p></div>
     </div>
-    <div class="meta">
-      <a href="mailto:utsavjivani.07@gmail.com">Email</a>
-      <a href="https://github.com/Utsav0706" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/utsavjivani07" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="Utsav_Jivani_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
-    </div>
   </div>
 </header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="shead"><h2>About me</h2><div class="rule"></div><span class="label">01</span></div>
+    <div class="about">
+      <div class="about-text">
+        <p class="about-lead">Hello! I'm Utsav, a software engineer in London who likes building systems that are measured, tested and honest about their results.</p>
+        <p>I hold an MSc in Software Engineering with Commendation from the University of Hertfordshire, and a First Class BSc in Information Technology. Before my MSc I spent six months as a game developer intern at Sky Infoway, working across 6 Unity projects: I built 5 interactive player features, integrated 50+ assets across 12 levels, improved frame rate by 18 FPS, and found and fixed 12+ defects before release.</p>
+        <p>Since then I've built <a href="#projects">AI Engine</a>, four connected Python systems: a research agent that fact-checks every claim, an LLM router that cuts model costs by 93% while keeping 95% of quality, an evaluation harness that blocks changes which make an agent worse, and an LLMOps platform that trains, releases and monitors a model. For my dissertation, <a href="#glitch">GLITCH</a>, I compared Utility AI and finite state machine agents under runtime glitches in Unity 6, across 390 agent-runs.</p>
+        <p>I'm looking for a Software Engineer or AI Engineer role where I can ship real systems, learn from a strong team and keep growing.</p>
+      </div>
+      <aside class="facts">
+        <div><span class="label">Based in</span><p>London, UK</p></div>
+        <div><span class="label">Looking for</span><p>Software, AI or backend engineer roles</p></div>
+        <div><span class="label">Available</span><p>Now · hybrid, on-site or remote</p></div>
+        <div><span class="label">Education</span><p>MSc Software Engineering (Commendation) · BSc IT (First Class)</p></div>
+        <div><span class="label">Main languages</span><p>Python · C# · Java · SQL</p></div>
+        <div><span class="label">Speaks</span><p>English · Hindi · Gujarati</p></div>
+      </aside>
+    </div>
+
+    <h3 class="subhead">What I do</h3>
+    <div class="focus">
+      <div>
+        <span class="label">01</span>
+        <h4>Full-stack AI systems</h4>
+        <p>Agents, RAG and APIs built as real products: login, background jobs, live progress, per-request budgets, tracing and security defences.</p>
+        <a class="more" href="scout.html">See Scout →</a>
+      </div>
+      <div>
+        <span class="label">02</span>
+        <h4>LLMOps &amp; cost efficiency</h4>
+        <p>Smart model routing, fine-tuning, release gates, canary rollouts and monitoring, cutting LLM cost by 93% while keeping quality high.</p>
+        <a class="more" href="gearbox.html">See Gearbox →</a>
+      </div>
+      <div>
+        <span class="label">03</span>
+        <h4>Game AI &amp; simulation</h4>
+        <p>AI decision architectures in Unity and C#, with telemetry capturing 13 metrics per agent per second and analysis in Python.</p>
+        <a class="more" href="#glitch">See GLITCH →</a>
+      </div>
+      <div>
+        <span class="label">04</span>
+        <h4>Software development &amp; testing</h4>
+        <p>Clean, tested code: 800+ automated tests with CI on every push in AI Engine, and 12+ defects caught before release at Sky Infoway.</p>
+        <a class="more" href="#work">See experience →</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 
 <section id="projects">
@@ -148,7 +208,7 @@
       <div class="tags"><b>Python</b><b>FastAPI</b><b>LangGraph</b><b>MCP</b><b>RAG</b><b>PostgreSQL</b><b>Redis</b><b>MLflow</b><b>Docker</b><b>GitHub Actions</b></div>
     </div>
 
-    <div class="feature">
+    <div class="feature" id="glitch">
       <div class="entry-head">
         <h3><a href="https://github.com/Utsav0706/Glitch" target="_blank" rel="noopener">GLITCH</a></h3>
         <span class="label">MSc dissertation · Sep 2026</span>
@@ -234,21 +294,30 @@
 
 <section id="work">
   <div class="wrap">
-    <div class="shead"><h2>Work</h2><div class="rule"></div><span class="label">03</span></div>
+    <div class="shead"><h2>Experience</h2><div class="rule"></div><span class="label">03</span></div>
 
     <div class="entry">
       <div class="entry-head">
         <h3>Game Developer Intern</h3>
         <span class="label">Nov 2024 — Jun 2025</span>
       </div>
-      <p class="role">Sky Infoway · Surat, India</p>
+      <p class="role">Sky Infoway · Surat, India · Internship, on-site · 6 projects</p>
+      <div class="specs four work-specs">
+        <div><b>5</b><small>Interactive player features</small></div>
+        <div><b>50+</b><small>Assets across 12 levels</small></div>
+        <div><b>+18 FPS</b><small>Frame-rate improvement</small></div>
+        <div><b>12+</b><small>Defects found and fixed</small></div>
+      </div>
+      <p class="sub-label label">What I did</p>
       <ul>
-        <li>Wrote core gameplay mechanics in C# inside Unity, taking features from written spec to working in-engine behaviour.</li>
-        <li>Integrated art and graphics assets, keeping visual treatment consistent across scenes and levels.</li>
-        <li>Ran functional and playtesting passes, logging and fixing defects before builds were handed over.</li>
-        <li>Worked with the team on end-to-end project delivery across a six-month placement.</li>
+        <li>Developed core gameplay mechanics in C# and Unity, delivering 5 interactive player features from written spec to working in-engine behaviour.</li>
+        <li>Integrated and optimised 50+ custom graphics and assets across 12 levels, improving frame rate by 18 FPS for smoother play.</li>
+        <li>Found and fixed 12+ defects through functional testing and playtesting before each build handover.</li>
+        <li>Contributed to 6 projects, coordinating technical requirements with the wider team so work was delivered on schedule.</li>
       </ul>
-      <div class="tags"><b>C#</b><b>Unity</b><b>Gameplay</b><b>QA / Playtesting</b></div>
+      <p class="sub-label label">What I learned</p>
+      <p class="learned">How a game studio ships: working from a spec, keeping performance in check, testing before every handover, and fitting my work into a team's schedule.</p>
+      <div class="tags"><b>C#</b><b>Unity</b><b>Gameplay</b><b>Optimisation</b><b>QA / Playtesting</b><b>Asset integration</b><b>Agile</b></div>
     </div>
   </div>
 </section>
