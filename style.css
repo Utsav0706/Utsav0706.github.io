@@ -249,9 +249,8 @@ header{padding:26px 0 12px}
 .profile{margin-bottom:46px}
 .cover{position:relative;height:230px;overflow:hidden;border-top:2px solid var(--ink);
   background:
-    radial-gradient(ellipse 38% 70% at 62% 8%,rgba(173,216,255,.85),rgba(173,216,255,0) 70%),
-    radial-gradient(ellipse 50% 90% at 18% 100%,rgba(70,96,190,.75),rgba(70,96,190,0) 70%),
-    linear-gradient(100deg,#4d5aa8 0%,#7f8fd0 34%,#a9b9ea 52%,#6f86cf 74%,#2f56b8 100%)}
+    linear-gradient(90deg,rgba(20,32,80,0) 30%,rgba(20,32,80,.38) 62%,rgba(20,32,80,.55) 100%),
+    url("assets/me/cover.webp") center 100%/cover no-repeat}
 .cover-text{position:absolute;right:6%;top:50%;transform:translateY(-50%);margin:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px;
   color:#fff;font-family:var(--display);font-weight:400;font-size:clamp(1.15rem,3.2vw,2.35rem);line-height:1.22;letter-spacing:-.01em;text-shadow:0 1px 12px rgba(20,30,80,.25)}
 .cover-text b{font-weight:800}
